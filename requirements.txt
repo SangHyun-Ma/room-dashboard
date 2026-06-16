@@ -1,0 +1,6 @@
+# Talos LIVE 백엔드 실행 의존성 (Python 3.11 기준)
+fastapi==0.136.3
+uvicorn[standard]==0.48.0
+anthropic==0.105.2
+pydantic==2.13.4
+PyMySQL==1.1.1

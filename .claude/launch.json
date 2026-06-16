@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "talos",
+      "runtimeExecutable": "C:\\Users\\cha97\\anaconda3\\envs\\test\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "talos_server:app", "--port", "8200", "--app-dir", "C:\\Users\\cha97\\Downloads\\run\\run"],
+      "port": 8200
+    },
+    {
+      "name": "talos2ref",
+      "runtimeExecutable": "C:\\Users\\cha97\\anaconda3\\envs\\test\\python.exe",
+      "runtimeArgs": ["-m", "uvicorn", "talos_server:app", "--port", "8201", "--app-dir", "C:\\Users\\cha97\\Downloads\\test\\해커톤2\\run2\\run"],
+      "port": 8201
+    }
+  ]
+}
